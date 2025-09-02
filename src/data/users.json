@@ -1,0 +1,53 @@
+[
+  {
+    "user_id": 1,
+    "username": "username1",
+    "password": "username1",
+    "purchased_products": ["Air Conditioner", "Stabilizer", "Smart Thermostat", "Air Purifier", "Compressor", "Humidifier"],
+    "purchase_frequency_per_year": 7,
+    "suggested_products": ["Dehumidifier", "Portable AC", "Cooling Tower", "Mini Split AC", "Smart Sensor", "Ducting Kit", "Air Filter", "Heat Pump"],
+    "reward_points": 450,
+    "purchase_history": [
+      {"product": "Air Conditioner", "date": "2024-01-15T10:30:00Z", "price": 35000},
+      {"product": "Stabilizer", "date": "2024-02-20T14:15:00Z", "price": 3200},
+      {"product": "Smart Thermostat", "date": "2024-03-10T09:45:00Z", "price": 11999},
+      {"product": "Air Purifier", "date": "2024-04-05T16:20:00Z", "price": 14999},
+      {"product": "Compressor", "date": "2024-05-12T11:10:00Z", "price": 25500},
+      {"product": "Humidifier", "date": "2024-06-18T13:30:00Z", "price": 4499}
+    ]
+  },
+  {
+    "user_id": 2,
+    "username": "username2",
+    "password": "username2",
+    "purchased_products": ["Heater", "Humidifier", "Smart Thermostat", "Air Purifier", "Dehumidifier"],
+    "purchase_frequency_per_year": 6,
+    "suggested_products": ["Air Conditioner", "Cooling Tower", "Portable AC", "Ventilation Fan", "Exhaust Fan", "Furnace", "Ducting Kit", "Compressor"],
+    "reward_points": 320,
+    "purchase_history": [
+      {"product": "Heater", "date": "2024-01-08T12:00:00Z", "price": 8999},
+      {"product": "Humidifier", "date": "2024-02-14T10:20:00Z", "price": 4499},
+      {"product": "Smart Thermostat", "date": "2024-03-22T15:45:00Z", "price": 11999},
+      {"product": "Air Purifier", "date": "2024-04-30T14:10:00Z", "price": 14999},
+      {"product": "Dehumidifier", "date": "2024-05-25T09:30:00Z", "price": 9999}
+    ]
+  },
+  {
+    "user_id": 3,
+    "username": "username3",
+    "password": "username3",
+    "purchased_products": ["Solar HVAC Unit", "Smart Thermostat", "Stabilizer", "Air Conditioner", "Air Purifier", "Mini Split AC", "Heat Pump"],
+    "purchase_frequency_per_year": 9,
+    "suggested_products": ["Cooling Tower", "Compressor", "Dehumidifier", "Smart Sensor", "Furnace", "Ventilation Fan", "Water Heater", "Portable AC"],
+    "reward_points": 680,
+    "purchase_history": [
+      {"product": "Solar HVAC Unit", "date": "2024-01-05T08:15:00Z", "price": 250000},
+      {"product": "Smart Thermostat", "date": "2024-02-12T11:30:00Z", "price": 11999},
+      {"product": "Stabilizer", "date": "2024-03-08T14:45:00Z", "price": 3200},
+      {"product": "Air Conditioner", "date": "2024-04-15T10:20:00Z", "price": 35000},
+      {"product": "Air Purifier", "date": "2024-05-20T16:10:00Z", "price": 14999},
+      {"product": "Mini Split AC", "date": "2024-06-25T13:40:00Z", "price": 45999},
+      {"product": "Heat Pump", "date": "2024-07-10T09:25:00Z", "price": 90000}
+    ]
+  }
+]

@@ -1,0 +1,116 @@
+{
+  "Air Conditioner": { 
+    "price": 35000, 
+    "suggestions": ["Stabilizer","Smart Thermostat","Air Purifier","Compressor","Cooling Tower","Portable AC","Mini Split AC","Dehumidifier","Heat Pump","Smart Sensor","Ducting Kit"], 
+    "description": "High-efficiency split air conditioner for residential and commercial cooling. Energy Star certified with advanced inverter technology.",
+    "image": "https://images.pexels.com/photos/7031720/pexels-photo-7031720.jpeg?auto=compress&cs=tinysrgb&w=400"
+  },
+  "Stabilizer": { 
+    "price": 3200, 
+    "suggestions": ["Air Conditioner","Compressor","Smart Thermostat","Portable AC","Cooling Tower","Mini Split AC","Air Purifier","Heat Pump"], 
+    "description": "Voltage stabilizer to protect ACs and sensitive electronics from power fluctuations. Digital display with surge protection.",
+    "image": "https://images.pexels.com/photos/356036/pexels-photo-356036.jpeg?auto=compress&cs=tinysrgb&w=400"
+  },
+  "Smart Thermostat": { 
+    "price": 11999, 
+    "suggestions": ["Air Conditioner","Heater","Dehumidifier","Portable AC","Mini Split AC","Smart Sensor","Cooling Tower","Air Purifier","Heat Pump"], 
+    "description": "Wi-Fi connected thermostat for smart scheduling and energy savings. Compatible with major HVAC systems.",
+    "image": "https://images.pexels.com/photos/5842227/pexels-photo-5842227.jpeg?auto=compress&cs=tinysrgb&w=400"
+  },
+  "Air Purifier": { 
+    "price": 14999, 
+    "suggestions": ["Humidifier","Dehumidifier","Smart Thermostat","Air Filter","Portable AC","Ventilation Fan","Exhaust Fan","Smart Sensor","Stabilizer"], 
+    "description": "Air purification system with multi-stage filtration for improved indoor air quality. HEPA filter included.",
+    "image": "https://images.pexels.com/photos/4239019/pexels-photo-4239019.jpeg?auto=compress&cs=tinysrgb&w=400"
+  },
+  "Compressor": { 
+    "price": 25500, 
+    "suggestions": ["Air Conditioner","Stabilizer","Cooling Tower","Portable AC","Mini Split AC","Heat Pump","Smart Thermostat"], 
+    "description": "Heavy-duty compressor units for HVAC and refrigeration systems. Variable speed technology for efficiency.",
+    "image": "https://images.pexels.com/photos/162553/keys-workshop-mechanic-tools-162553.jpeg?auto=compress&cs=tinysrgb&w=400"
+  },
+  "Cooling Tower": { 
+    "price": 120000, 
+    "suggestions": ["Compressor","Air Conditioner","Stabilizer","Smart Thermostat","Portable AC","Mini Split AC","Heat Pump","Smart Sensor","Air Purifier","Dehumidifier"], 
+    "description": "Industrial cooling tower for large HVAC systems and process cooling. Corrosion-resistant construction.",
+    "image": "https://images.pexels.com/photos/162477/industrial-plant-factory-evening-162477.jpeg?auto=compress&cs=tinysrgb&w=400"
+  },
+  "Portable AC": { 
+    "price": 18999, 
+    "suggestions": ["Stabilizer","Smart Thermostat","Air Purifier","Cooling Tower","Mini Split AC","Compressor","Dehumidifier","Humidifier"], 
+    "description": "Compact portable air conditioner — easy to move and install. Perfect for spot cooling applications.",
+    "image": "https://images.pexels.com/photos/7031720/pexels-photo-7031720.jpeg?auto=compress&cs=tinysrgb&w=400"
+  },
+  "Mini Split AC": { 
+    "price": 45999, 
+    "suggestions": ["Smart Thermostat","Compressor","Air Conditioner","Stabilizer","Portable AC","Cooling Tower","Heat Pump","Air Purifier"], 
+    "description": "Ductless mini-split system for zone-based efficient cooling. Quiet operation with remote control.",
+    "image": "https://images.pexels.com/photos/7031720/pexels-photo-7031720.jpeg?auto=compress&cs=tinysrgb&w=400"
+  },
+  "Dehumidifier": { 
+    "price": 9999, 
+    "suggestions": ["Air Purifier","Smart Thermostat","Humidifier","Portable AC","Mini Split AC","Air Filter","Cooling Tower","Smart Sensor"], 
+    "description": "Removes excess moisture from indoor air to prevent mold and dampness. Auto-drain function included.",
+    "image": "https://images.pexels.com/photos/4239019/pexels-photo-4239019.jpeg?auto=compress&cs=tinysrgb&w=400"
+  },
+  "Humidifier": { 
+    "price": 4499, 
+    "suggestions": ["Heater","Air Purifier","Dehumidifier","Smart Thermostat","Ventilation Fan","Air Conditioner","Portable AC"], 
+    "description": "Adds moisture to dry indoor air for improved comfort and health. Ultrasonic technology for quiet operation.",
+    "image": "https://images.pexels.com/photos/4239019/pexels-photo-4239019.jpeg?auto=compress&cs=tinysrgb&w=400"
+  },
+  "Ventilation Fan": { 
+    "price": 3200, 
+    "suggestions": ["Air Purifier","Dehumidifier","Exhaust Fan","Ducting Kit","Smart Sensor","Cooling Tower","Air Filter"], 
+    "description": "High-flow ventilation fan for bathrooms, kitchens, and utility spaces. Energy efficient motor.",
+    "image": "https://images.pexels.com/photos/162553/keys-workshop-mechanic-tools-162553.jpeg?auto=compress&cs=tinysrgb&w=400"
+  },
+  "Exhaust Fan": { 
+    "price": 2500, 
+    "suggestions": ["Ventilation Fan","Ducting Kit","Air Purifier","Cooling Tower","Smart Sensor"], 
+    "description": "Compact exhaust fan for removing stale air and odors. Low noise operation with powerful motor.",
+    "image": "https://images.pexels.com/photos/162553/keys-workshop-mechanic-tools-162553.jpeg?auto=compress&cs=tinysrgb&w=400"
+  },
+  "Ducting Kit": { 
+    "price": 4200, 
+    "suggestions": ["Ventilation Fan","Air Conditioner","Exhaust Fan","Cooling Tower","Portable AC","Smart Sensor"], 
+    "description": "Ducting and installation kit for HVAC and ventilation setups. Includes all necessary fittings and seals.",
+    "image": "https://images.pexels.com/photos/162477/industrial-plant-factory-evening-162477.jpeg?auto=compress&cs=tinysrgb&w=400"
+  },
+  "Solar HVAC Unit": { 
+    "price": 250000, 
+    "suggestions": ["Smart Thermostat","Stabilizer","Cooling Tower","Air Conditioner","Portable AC","Mini Split AC","Compressor"], 
+    "description": "Solar-powered HVAC unit for off-grid and energy-efficient installations. Complete integrated system with battery backup.",
+    "image": "https://images.pexels.com/photos/433308/pexels-photo-433308.jpeg?auto=compress&cs=tinysrgb&w=400"
+  },
+  "Water Heater": { 
+    "price": 7999, 
+    "suggestions": ["Heater","Humidifier","Smart Thermostat","Furnace","Cooling Tower","Smart Sensor"], 
+    "description": "Electric water heater for residential hot water needs. Tank-less design for space efficiency.",
+    "image": "https://images.pexels.com/photos/162553/keys-workshop-mechanic-tools-162553.jpeg?auto=compress&cs=tinysrgb&w=400"
+  },
+  "Heat Pump": { 
+    "price": 90000, 
+    "suggestions": ["Heater","Smart Thermostat","Cooling Tower","Air Conditioner","Mini Split AC","Compressor","Portable AC","Dehumidifier"], 
+    "description": "Heat pump system for efficient heating and cooling. Dual-fuel capability with smart controls.",
+    "image": "https://images.pexels.com/photos/162477/industrial-plant-factory-evening-162477.jpeg?auto=compress&cs=tinysrgb&w=400"
+  },
+  "Furnace": { 
+    "price": 39999, 
+    "suggestions": ["Heater","Smart Thermostat","Heat Pump","Cooling Tower","Smart Sensor","Air Conditioner"], 
+    "description": "High-efficiency furnace for reliable heating performance. Variable speed blower with smart diagnostics.",
+    "image": "https://images.pexels.com/photos/162477/industrial-plant-factory-evening-162477.jpeg?auto=compress&cs=tinysrgb&w=400"
+  },
+  "Air Filter": { 
+    "price": 1499, 
+    "suggestions": ["Air Purifier","Dehumidifier","Smart Thermostat","Ventilation Fan","Cooling Tower"], 
+    "description": "Replacement filters for air purifiers and HVAC systems. High-efficiency particulate air (HEPA) filtration.",
+    "image": "https://images.pexels.com/photos/4239019/pexels-photo-4239019.jpeg?auto=compress&cs=tinysrgb&w=400"
+  },
+  "Smart Sensor": { 
+    "price": 2499, 
+    "suggestions": ["Smart Thermostat","Air Purifier","Cooling Tower","Portable AC","Air Conditioner","Dehumidifier","Mini Split AC","Heat Pump","Furnace","Air Filter"], 
+    "description": "Environmental sensor for temperature, humidity, and air-quality monitoring. Wireless connectivity with mobile app.",
+    "image": "https://images.pexels.com/photos/5842227/pexels-photo-5842227.jpeg?auto=compress&cs=tinysrgb&w=400"
+  }
+}
